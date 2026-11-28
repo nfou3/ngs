@@ -1,4 +1,2 @@
-EST - WILIETE (ALWAN 6 s1) : https://api10.apiforyourwebsite.cfd/sokaspr/npreefepuijo/index.html
-EST - WILIETE (ALWAN 6 s2) : https://blcco.linkip.org/live/3456_.m3u8
-ZAMALEK - CA (ALWAN 4 s1) : https://ais10.aisupernet.cfd/sokaspr/xzdxjejjocgb/index.html
-ZAMALEK - CA (ALWAN 4 s2) : https://blcco.linkip.org/live/3458_.m3u8
+EST - WILIETE (ALWAN 6) : https://api10.apiforyourwebsite.cfd/sokaspr/npreefepuijo/index.html
+ZAMALEK - CA (ALWAN 4) : https://ais10.aisupernet.cfd/sokaspr/xzdxjejjocgb/index.html
