@@ -4,3 +4,4 @@ SPORT: https://www.youtube.com/live/AJgZwQav5Uk
 aloula : <iframe src="https://snrt.player.easybroadcast.io/events/73_aloula_w1dqfwm" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 alinsen: <iframe width="560" height="315" src="https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alinsen" style="border:none;" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; xr-spatial-tracking; encrypted-media"></iframe>
 song : https://archive.org/download/mr-bean-the-animated-series-the-complete-series-3/12.%20Eau%20de%20Bean.mp4
+para : https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/playlists/samsungtvplus/main/samsungtvplus.m3u
